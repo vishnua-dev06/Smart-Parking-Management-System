@@ -65,17 +65,12 @@ The `Servo` and `Wire` libraries are standard Arduino libraries.
 - The slot count resets when the Arduino restarts.
 - The system handles one car at a time and waits until that car has passed both sensors.
 
-## Contributing
+## Contributors
 
-Contributions are welcome! If you'd like to improve the code, wiring documentation, or add features (such as saving slot counts to EEPROM or supporting more slots):
-
-1. Fork the repository.
-2. Create a new branch (`git checkout -b feature/your-feature`).
-3. Make your changes and test them on your Arduino setup if possible.
-4. Commit your changes (`git commit -m "Add your feature"`).
-5. Push to your branch (`git push origin feature/your-feature`) and open a Pull Request.
-
-For bug reports or suggestions, please open an issue on GitHub.
+- **Vishnu A** — [@vishnua-dev06](https://github.com/vishnua-dev06)
+- **Sidharth S**
+- **P P PRANAV**
+- **P Pranav**
 
 ## Credits
 
