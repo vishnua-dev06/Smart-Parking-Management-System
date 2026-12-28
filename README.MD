@@ -65,6 +65,18 @@ The `Servo` and `Wire` libraries are standard Arduino libraries.
 - The slot count resets when the Arduino restarts.
 - The system handles one car at a time and waits until that car has passed both sensors.
 
+## Contributing
+
+Contributions are welcome! If you'd like to improve the code, wiring documentation, or add features (such as saving slot counts to EEPROM or supporting more slots):
+
+1. Fork the repository.
+2. Create a new branch (`git checkout -b feature/your-feature`).
+3. Make your changes and test them on your Arduino setup if possible.
+4. Commit your changes (`git commit -m "Add your feature"`).
+5. Push to your branch (`git push origin feature/your-feature`) and open a Pull Request.
+
+For bug reports or suggestions, please open an issue on GitHub.
+
 ## Credits
 
 The LCD driver in `Library/` is a third-party LiquidCrystal I2C library, based on work by [DFRobot](https://www.dfrobot.com).
